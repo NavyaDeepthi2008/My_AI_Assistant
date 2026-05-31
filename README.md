@@ -5,6 +5,24 @@ Switch between **Gemini, ChatGPT, Claude, DeepSeek, and Ollama** — all from on
 
 ---
 
+## ✨ Features
+
+- Multi-provider AI architecture
+- Support for Gemini, ChatGPT, Claude, DeepSeek, and Ollama
+- Modern and responsive user interface
+- Dark and Light theme support
+- Chat history management, rename and organize chat sessions
+- Create, search and manage multiple conversations instantly
+- Export conversations as text files
+- SQLite database integration for local data storage
+- REST API backend built with Flask
+- Provider-based architecture for easy AI integration
+- Settings panel for AI provider configuration
+- Keyboard shortcuts for faster navigation
+- Mobile-friendly design
+
+  ---
+
 ## 📁 Project Structure
 
 ```
@@ -37,161 +55,42 @@ my-ai-assistant/
 
 ---
 
-## 🚀 Quick Start
-
-### 1. Install Python (if not installed)
-Download Python 3.10+ from https://python.org
-
-### 2. Navigate to the project
-```bash
-cd my-ai-assistant
-```
-
-### 3. Create a virtual environment (recommended)
-```bash
-python -m venv venv
-
-# On Mac/Linux:
-source venv/bin/activate
-
-# On Windows:
-venv\Scripts\activate
-```
-
-### 4. Install dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Run the application
-```bash
-cd backend
-python app.py
-```
-
-### 6. Open in browser
-```
-http://127.0.0.1:5000
-```
-
----
-
 ## 🤖 Connect AI Providers
 
 ### Gemini (Google)
-1. Get a free API key: https://aistudio.google.com/app/apikey
-2. Set the environment variable:
-   ```bash
-   # Mac/Linux
-   export GEMINI_API_KEY=your_key_here
-
-   # Windows
-   set GEMINI_API_KEY=your_key_here
-   ```
-3. Restart the server
-
 ### ChatGPT (OpenAI)
-1. Get an API key: https://platform.openai.com/api-keys
-2. Set the environment variable:
-   ```bash
-   export OPENAI_API_KEY=your_key_here
-   ```
-
 ### Claude (Anthropic)
-1. Get an API key: https://console.anthropic.com
-2. Set the environment variable:
-   ```bash
-   export ANTHROPIC_API_KEY=your_key_here
-   ```
-
 ### DeepSeek
-1. Get an API key: https://platform.deepseek.com
-2. Set the environment variable:
-   ```bash
-   export DEEPSEEK_API_KEY=your_key_here
-   ```
-
 ### Ollama (Local Models – FREE, no API key)
-1. Install Ollama: https://ollama.com
-2. Start Ollama server:
-   ```bash
-   ollama serve
-   ```
-3. Pull a model (e.g. Llama 3):
-   ```bash
-   ollama pull llama3
-   ```
-4. Ollama works automatically – no API key needed!
 
 ---
 
-## 🌐 API Reference
+## 🚀 Future Improvements
 
-| Method | Endpoint                      | Description                        |
-|--------|-------------------------------|------------------------------------|
-| GET    | `/api/providers`              | List all AI providers + status     |
-| GET    | `/api/chats`                  | Get all chat sessions              |
-| GET    | `/api/chats?q=term`           | Search chat sessions               |
-| POST   | `/api/chats`                  | Create new chat session            |
-| GET    | `/api/chats/<id>`             | Get session + messages             |
-| PUT    | `/api/chats/<id>`             | Rename / change provider           |
-| DELETE | `/api/chats/<id>`             | Delete session                     |
-| POST   | `/api/chat`                   | Send message, get AI response      |
-| DELETE | `/api/chats/<id>/messages`    | Clear messages in session          |
-| GET    | `/api/chats/<id>/export`      | Export chat as text                |
+- Multi-model comparison mode (Gemini vs ChatGPT vs Claude)
+- One-prompt-to-multiple-AIs feature
+- Voice assistant support
+- Chat export as PDF and Markdown
+- User authentication and cloud sync
+- File upload and document chat
+- Local AI model support through Ollama
+- Advanced search across conversation history
+- Team workspaces and shared chats
+- Public deployment with custom domain
 
 ---
 
-## ⌨️ Keyboard Shortcuts
+## Tech Stack
 
-| Shortcut         | Action           |
-|------------------|------------------|
-| `Enter`          | Send message     |
-| `Shift + Enter`  | New line         |
-| `Ctrl + N`       | New chat         |
-| `Ctrl + K`       | Search chats     |
-| `Escape`         | Close modals     |
-
----
-
-## 🚢 Deployment (Production)
-
-### Option 1: Heroku
-```bash
-pip install gunicorn
-echo "web: gunicorn -w 4 -b 0.0.0.0:\$PORT backend.app:app" > Procfile
-```
-
-### Option 2: Railway / Render
-- Connect your GitHub repo
-- Set start command: `cd backend && python app.py`
-- Add environment variables for API keys
-
-### Option 3: VPS (Ubuntu)
-```bash
-pip install gunicorn
-gunicorn -w 4 -b 0.0.0.0:5000 app:app
-```
+| Layer | Technology |
+|--------|------------|
+| Backend | Python, Flask |
+| Database | SQLite |
+| Frontend | HTML, CSS, JavaScript |
+| AI Integration | Gemini, OpenAI, Claude, DeepSeek, Ollama (Provider Architecture) |
 
 ---
 
-## 🛠️ Customisation
+## 👩‍💻 Author
 
-- **Change default model**: Edit `DEFAULT_PROVIDER` in `backend/config.py`
-- **Add a new AI provider**: Create a new file in `backend/providers/`, inherit from `BaseProvider`, register it in `ProviderManager`
-- **Change theme colours**: Edit CSS variables in `frontend/static/css/style.css`
-
----
-
-## 📦 Tech Stack
-
-| Layer      | Technology                              |
-|------------|-----------------------------------------|
-| Backend    | Python 3.10+, Flask 3.x                 |
-| Database   | SQLite (via Python's built-in sqlite3)  |
-| Frontend   | HTML5, CSS3, Vanilla JavaScript         |
-| AI Layer   | Abstracted provider architecture        |
-
----
-
-Built with ❤️ as a GitHub & resume-worthy project.
+Developed by Navya Deepthi as a learning project focused on full-stack development, AI integration architecture, and modern web application design.
