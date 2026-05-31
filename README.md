@@ -55,12 +55,6 @@ my-ai-assistant/
 
 ---
 
-## Live Demo
-
-[Launch My AI Assistant](https://my-ai-assistant-0b5m.onrender.com/)
-
----
-
 ## Screenshots
 
 ### Main Interface1 (blacktheme)
@@ -82,7 +76,9 @@ my-ai-assistant/
 ---
 
 ## Live Demo Link
-https://my-ai-assistant-0b5m.onrender.com/
+[Launch My AI Assistant](https://my-ai-assistant-0b5m.onrender.com/)
+
+---
 
 ## 🤖 Connect AI Providers
 
