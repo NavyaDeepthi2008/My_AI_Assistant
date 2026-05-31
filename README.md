@@ -55,6 +55,30 @@ my-ai-assistant/
 
 ---
 
+## Live Demo
+
+[Launch My AI Assistant](https://my-ai-assistant-0b5m.onrender.com/)
+
+---
+
+## Screenshots
+
+### Main Interface1
+
+![UI-blacktheme](screenshots/UI-blacktheme.png.png)
+
+### Main Interface2
+
+![UI-whitetheme](screenshots/UI-whitetheme.png.png)
+
+### Provider Selection
+
+![providerselection](screenshots/providerselection.png.png)
+
+### Settings Panel
+
+![settingspanel](screenshots/settingspanel.png.png)
+
 ## 🤖 Connect AI Providers
 
 ### Gemini (Google)
