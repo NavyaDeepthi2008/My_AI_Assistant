@@ -63,21 +63,26 @@ my-ai-assistant/
 
 ## Screenshots
 
-### Main Interface1
+### Main Interface1 (blacktheme)
 
-![UI-blacktheme](screenshots/UI-blacktheme.png.png)
+![UI-blacktheme](Screenshots/UI-blacktheme.png.png)
 
-### Main Interface2
+### Main Interface2 (whitetheme)
 
-![UI-whitetheme](screenshots/UI-whitetheme.png.png)
+![UI-whitetheme](Screenshots/UI-whitetheme.png.png)
 
 ### Provider Selection
 
-![providerselection](screenshots/providerselection.png.png)
+![providerselection](Screenshots/providerselection.png.png)
 
 ### Settings Panel
 
-![settingspanel](screenshots/settingspanel.png.png)
+![settingspanel](Screenshots/settingspanel.png.png)
+
+---
+
+## Live Demo Link
+https://my-ai-assistant-0b5m.onrender.com/
 
 ## 🤖 Connect AI Providers
 
